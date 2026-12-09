@@ -78,14 +78,6 @@
 
 ---
 
-<div align="center">
-
-### 💼 Open to opportunities | Abierto a oportunidades
-**🇺🇸** *Feel free to reach out if you want to collaborate on interesting projects!*  
-**🇵🇷** *¡No dudes en contactarme si quieres colaborar en proyectos interesantes!*
-
----
-
 ⭐ From Ponce, Puerto Rico 🇵🇷 with ❤️
 
 </div>
